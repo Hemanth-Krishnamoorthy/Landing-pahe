@@ -1,0 +1,465 @@
+/* navigation bar tag class */
+.nvg {
+    display: flex;
+    margin: 0%;
+    align-items: center;
+    background-color: rgba(33, 31, 31, 0.2);
+    font-family: 'Poppins', sans-serif;
+    border-radius: 20px;
+
+}
+
+
+/*Logo and name div class*/
+.log {
+    
+    display: flex;            
+    align-items: center;     
+    margin-left:2%;
+}
+
+
+/* name class */
+.cn {
+
+    font-size: 19px;          
+    color:white;
+}
+
+
+/* nav elements list class */
+.ni {
+    display: flex;
+    gap: 70px;               
+    list-style: none;        
+    font-size: 17px;
+    
+    
+}
+
+.ni a{
+    text-decoration: none;     
+    color:white;
+    border-radius: 100%;     
+    border-radius: 5px;
+
+}
+
+.ni a:hover{
+    color:rgb(50, 39, 30);
+
+}
+
+
+/* home page main body class */
+.home{
+
+    background-image: url('IMAGES/pexels-eberhardgross-534164.jpg');
+    background-repeat: no-repeat;
+    background-size:cover;
+    font-family: 'Open Sans', sans-serif; 
+    
+    
+
+}
+
+.nvgi{
+    
+    margin-left: 500px;
+    
+}
+
+
+/* Hero content styling */
+.content {
+    display: flex;                
+    flex-direction: column;        
+    justify-content: center;     
+    height: 500px;                
+    color: rgb(247, 248, 249);              
+    font-family: 'Poppins', sans-serif;
+    margin-left: 5%;
+    align-items: center;
+   
+
+}
+.con{
+    font-size: 130%;
+}
+
+
+
+/*about us*/
+
+.about-section {
+    width: 950px;
+    margin: 80px 200px;
+    padding: 50px;
+    background-color: #0077b6; 
+    border-radius: 20px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.25);
+    font-family: 'Open Sans', sans-serif;
+    color: #fff;
+}
+
+.about-section h1 {
+    font-size: 42px;
+    text-align: center;
+    margin-bottom: 25px;
+    font-family: 'Poppins', sans-serif;
+    letter-spacing: 2px;
+    border-bottom: 3px solid rgb(255,255,255);
+    padding-bottom: 5px;
+}
+
+.about-section h2 {
+    font-size: 26px;
+    margin-top: 30px;
+    margin-bottom: 15px;
+    color: #ffe066;
+    font-family: 'Poppins', sans-serif;
+    border-left: 5px solid #fff;
+    padding-left: 12px;
+}
+
+.about-section p {
+    font-size: 18px;
+    line-height: 1.8;
+    margin-bottom: 15px;
+    color: #f9f9f9;
+}
+
+.about-section ul {
+    margin-left: 20px;
+    font-size: 18px;
+    color: #f0f0f0;
+}
+
+.about-section li {
+    margin-bottom: 10px;
+    padding-left: 25px;
+}
+
+
+/* Destinations Page */
+.dest-body {
+    background-image:url('https://images.unsplash.com/photo-1501785888041-af3ef285b470');
+    background-size: cover;
+    background-position: center;
+    font-family: 'Open Sans', sans-serif;
+}
+
+/* Section styling */
+.destinations {
+    max-width: 1200px;
+    margin: 80px auto;
+    padding: 30px;
+    text-align: center;
+    color: white;
+}
+
+.destinations h1 {
+    font-size: 42px;
+    font-family: 'Poppins', sans-serif;
+    margin-bottom: 10px;
+    letter-spacing: 1px;
+}
+
+.dest-intro {
+    font-size: 18px;
+    margin-bottom: 40px;
+    color: white;
+}
+
+.dest-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.dest-card {
+    background: #fff;
+    border-radius: 15px;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.2);
+    width: 280px;
+    transition: 0.5s;
+    overflow: hidden;
+}
+
+.dest-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.dest-card h2 {
+    font-size: 22px;
+    color: #0077b6;
+    font-family: 'Poppins', sans-serif;
+}
+
+.dest-card p {
+    font-size: 16px;
+    margin: 10px;
+    color: #333;
+    font-family: 'Open Sans', sans-serif;
+}
+
+.dest-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 12px 30px rgba(0,0,0,0.3);
+}
+
+
+/* Packages Page */
+.pack-body {
+    background-image:url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e');
+    background-size: cover;
+    font-family: 'Open Sans', sans-serif;
+}
+
+/* Section styling */
+.packages {
+    max-width: 1200px;
+    margin: 80px 120px;
+    padding: 30px;
+    text-align: center;
+    color: white;
+}
+
+.packages h1 {
+    font-size: 42px;
+    font-family: 'Poppins', sans-serif;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.pack-intro {
+    font-size: 18px;
+    margin-bottom: 40px;
+    color: white;
+}
+
+.pack-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+    justify-content: center;
+}
+
+.pack-card {
+    background: #fff;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.2);
+    width: 280px;
+    transition: 0.3s;
+    color: #333;
+    padding-bottom: 20px;
+}
+
+
+.pack-card img {
+    width: 100%;
+    height: 200px;
+ 
+}
+
+.pack-card h2 {
+    font-size: 22px;
+    margin: 15px 0 10px;
+    font-family: 'Poppins', sans-serif;
+    color: #0077b6;
+}
+
+.pack-card p {
+    font-size: 16px;
+    margin: 0 20px 10px;
+    line-height: 1.5;
+}
+
+.price {
+    display: block;
+    font-size: 20px;
+    font-weight: bold;
+    color: #e63946;
+    margin: 10px 0;
+}
+
+
+.book-btn {
+    background: #0077b6;
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 30px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.book-btn:hover {
+    background: #023e8a;
+    transform: scale(1.05);
+}
+
+
+.pack-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 12px 30px rgba(0,0,0,0.3);
+}
+
+/* Contact Page Background */
+.contact-body {
+  background-image:url("https://images.unsplash.com/photo-1507525428034-b723cf961d3e");
+  background-size: cover;
+  background-position: center;
+  font-family: 'Open Sans', sans-serif;
+  min-height: 100vh;
+}
+
+/* Contact Section Box */
+.contact-section {
+  width: 600px;
+  margin: 80px auto;
+  background: rgba(255,255,255,0.95);
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+  text-align: center;
+}
+
+.contact-section h1 {
+  font-size: 36px;
+  font-family: 'Poppins', sans-serif;
+  color: #0077b6;
+  margin-bottom: 15px;
+}
+
+.contact-section p {
+  font-size: 16px;
+  color: #333;
+  margin-bottom: 25px;
+  line-height: 1.6;
+}
+
+/* Form */
+.contact-form .form-group {
+  margin-bottom: 20px;
+  text-align: left;
+}
+
+.contact-form label {
+  display: block;
+  margin-bottom: 8px;
+  color: #222;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 12px 15px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  font-size: 15px;
+  
+}
+
+
+
+/* Button */
+.btn-submit {
+  width: 100%;
+  padding: 14px;
+  background: #0077b6;
+  color: #fff;
+  font-size: 16px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+
+}
+
+.btn-submit:hover {
+  background: #023e8a;
+}
+
+/* Booking Page Background */
+.booking-body {
+  background-image: url("https://images.unsplash.com/photo-1507525428034-b723cf961d3e");
+  background-size: cover;
+  font-family: 'Open Sans', sans-serif;
+  min-height: 100vh;
+}
+
+/* Booking Section Box */
+.booking-section {
+  width: 650px;
+  margin: 80px auto;
+  background: rgba(255,255,255,0.95);
+  padding: 45px;
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+  text-align: center;
+}
+
+.booking-section h1 {
+  font-size: 36px;
+  font-family: 'Poppins', sans-serif;
+  color: #0077b6;
+  margin-bottom: 15px;
+}
+
+.booking-section p {
+  font-size: 16px;
+  color: #333;
+  margin-bottom: 30px;
+}
+
+/* Form */
+.booking-form .form-group {
+  margin-bottom: 20px;
+  text-align: left;
+}
+
+.booking-form label {
+  display: block;
+  margin-bottom: 8px;
+  color: #222;
+}
+
+.booking-form input,
+.booking-form select,
+.booking-form textarea {
+  width: 100%;
+  padding: 12px 15px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  font-size: 15px;
+
+}
+
+.booking-form input:focus,
+.booking-form select:focus,
+.booking-form textarea:focus {
+  border-color: #0077b6;
+  box-shadow: 0 0 8px rgba(0,119,182,0.3);
+}
+
+/* Button */
+.btn-book {
+  width: 100%;
+  padding: 14px;
+  background: #0077b6;
+  color: #fff;
+  font-size: 16px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.btn-book:hover {
+  background: #023e8a;
+}
